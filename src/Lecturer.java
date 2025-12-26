@@ -1,3 +1,5 @@
+package src;
+
 public class Lecturer extends ResearchAssociate {
 
 	private Course[] courses;

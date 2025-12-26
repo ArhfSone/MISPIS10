@@ -1,3 +1,5 @@
+package src;
+
 public class AdministrativeEmployee extends Employee {
 
 	protected String job;

@@ -1,3 +1,5 @@
+package src;
+
 public abstract class Employee {
 
 	protected int ssNo;

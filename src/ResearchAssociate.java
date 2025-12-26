@@ -1,3 +1,5 @@
+package src;
+
 public class ResearchAssociate extends Employee {
 
 	protected String fieldOfStudy;
